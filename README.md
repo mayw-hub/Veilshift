@@ -1,5 +1,8 @@
 # Veilshift
 
+## 用途声明
+
+本项目用于在合规地区管理多个 Claude 账号的本地环境与登录态，面向因出差、旅居等原因身处支持地区的用户。请遵守 Anthropic 服务条款；禁止用于账号转售、共享、代注册或规避地区限制。本地环境检查只影响本机配置，不改变服务端记录，也不构成账号不被限制的保证。
 [简体中文](README.md)  |  [English](README.en.md)
 
 首页 · [安装与授权](INSTALL.md) · [原版对比](docs/CHANGES.md) · [更新记录](CHANGELOG.md) · [界面指南](docs/DESIGN.md) · [常见问题](docs/FAQ.md) · [验证范围](docs/VERIFY.md) · [安全](SECURITY.md) · [鸣谢](NOTICE.md)
